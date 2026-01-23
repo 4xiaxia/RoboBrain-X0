@@ -96,7 +96,7 @@ optax==0.2.4
 orbax-checkpoint==0.11.0
 pillow==11.3.0
 proglog==0.1.12
-protobuf==5.29.2
+protobuf==7.34.0rc1
 pycparser==2.22
 Pygments==2.18.0
 pymodbus==2.5.3
