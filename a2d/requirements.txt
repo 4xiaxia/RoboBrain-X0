@@ -184,7 +184,7 @@ pydantic==2.11.4
 pydantic_core==2.33.2
 pydocstyle==6.1.1
 pyflakes==2.4.0
-Pygments==2.11.2
+Pygments==2.19.2
 PyGObject==3.42.1
 PyHamcrest==2.0.2
 PyICU==2.8.1
