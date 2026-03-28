@@ -292,7 +292,7 @@ tf2-tools==0.25.12
 theora-image-transport==2.5.3
 toml==0.10.2
 tomli==2.2.1
-tornado==6.1
+tornado==6.5.5
 trajectory-msgs==4.8.0
 Twisted==22.1.0
 typing-inspection==0.4.0
