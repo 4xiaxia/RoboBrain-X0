@@ -67,7 +67,7 @@ constantly==15.1.0
 cosine-bus @ file:///home/agi/a2d_sdk/a2d_sdk/cosine_bus-2.0.0-cp310-cp310-linux_aarch64.whl#sha256=7836214735ee58837dfdc0f6bee3ee1dee3f299128a618adf6eb253b3ee072ba
 coverage==7.8.0
 cpuset==1.6
-cryptography==3.4.8
+cryptography==46.0.6
 cupshelpers==1.0
 cv-bridge==3.2.1
 cycler==0.11.0
