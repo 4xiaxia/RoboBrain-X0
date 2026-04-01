@@ -189,7 +189,7 @@ PyGObject==3.42.1
 PyHamcrest==2.0.2
 PyICU==2.8.1
 pyinotify==0.9.6
-PyJWT==2.3.0
+PyJWT==2.12.0
 pymacaroons==0.13.0
 PyNaCl==1.5.0
 pynput @ file:///home/agi/app/a2d_sdk/gdk_device_installer/pynput-1.8.1-py2.py3-none-any.whl#sha256=42dfcf27404459ca16ca889c8fb8ffe42a9fe54f722fd1a3e130728e59e768d2
