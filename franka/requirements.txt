@@ -115,7 +115,7 @@ qt-dotgraph==0.4.3
 qt-gui==0.4.3
 qt-gui-cpp==0.4.3
 qt-gui-py-common==0.4.3
-requests==2.32.3
+requests==2.33.0
 resource-retriever==1.12.9
 rich==13.9.4
 rosbag==1.17.0
